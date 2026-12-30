@@ -1,6 +1,6 @@
-import Container from "@/components/ui/Container";
+import Container from "../components/ui/Container";
 import React from "react";
-import { Button } from "@/components/button";
+import { Button } from "../components/button";
 
 const Home = () => {
   return (
